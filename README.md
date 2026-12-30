@@ -1,3 +1,4 @@
+
 # 👋 Hello, I'm Abdelrhman!
 
 ### 🤖 AI Enthusiast | 💻 Programming | 🚀 Technology Explorer
@@ -22,25 +23,25 @@ I believe in continuous learning, experimenting with new ideas, and turning know
 
 ## 🛠️ Technologies & Interests
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,vscode\&theme=dark)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,vscode&theme=dark)
 
-*This represents technologies I'm interested in exploring, not a claim of proficiency in every one.*
+*Technologies I'm interested in exploring and learning.*
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=abdelrhman914&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=abdelrhman914\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abdelrhman914&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=abdelrhman914\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdelrhman914&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=abdelrhman914&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=abdelrhman914\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdelrhman914&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=abdelrhman914&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/abdelrhman914](https://github.com/abdelrhman914)">     \<img src="[https://img.shields.io/badge/GitHub-abdelrhman914-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-abdelrhman914-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-abdelrhman914-181717?style=for-the-badge&logo=github)](https://github.com/abdelrhman914)
 
 ---
 
@@ -50,6 +51,4 @@ I believe in continuous learning, experimenting with new ideas, and turning know
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0d1117,50:161b22,100:1f6feb\&height=120\&section=footer)" />
-\</p>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer)
