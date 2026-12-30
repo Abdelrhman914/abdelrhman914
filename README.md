@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37008206/README.md)
 
 <p align="center"><img src="assets/banner.gif" width="100%" alt="Abdelrhman Walid Ali. Welcome to my library."></p>
 
