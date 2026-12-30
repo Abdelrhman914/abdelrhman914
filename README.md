@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36995301/README.md)
 ![Abdelrhman914 pixel-art banner](./assets/pixel-profile-banner.png)
 
 # 👾 `ABDELRHMAN.exe`
@@ -44,14 +45,29 @@ Hi! I'm Abdelrhman. I'm interested in Artificial Intelligence, programming, and 
 
 ![Contribution streak](https://streak-stats.demolab.com?user=abdelrhman914&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=BC8CFF)
 
-## 🧩 PROJECTS
+## 📅 DAILY ACTIVITY — PIXEL LOG
 
-> Projects will be featured here as I publish them.
+> Each square represents GitHub contribution activity on a day. More activity makes a brighter tile.
 
-<!-- Add projects using this pattern:
-### Project name
-Short description of what it does.
-[Open repository](https://github.com/abdelrhman914/REPOSITORY-NAME)
+![Daily GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=abdelrhman914&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Daily%20GitHub%20Activity)
+
+**What this tracks:** GitHub-recorded contributions such as commits, pull requests, issues and reviews, depending on GitHub's contribution rules. It does not measure hours worked or time spent coding.
+
+
+## 🧩 PINNED REPOSITORIES — PROJECT SELECT
+
+> Your projects, presented like selectable levels in a pixel-art game.
+> Replace the example repository names below with your actual pinned repository names.
+
+| SLOT | PROJECT | DESCRIPTION |
+|:---:|:---|:---|
+| 🟦 01 | **[Project One](https://github.com/abdelrhman914/REPOSITORY-1)** | Add a short description of your first project. |
+| 🟪 02 | **[Project Two](https://github.com/abdelrhman914/REPOSITORY-2)** | Add a short description of your second project. |
+| 🟩 03 | **[Project Three](https://github.com/abdelrhman914/REPOSITORY-3)** | Add a short description of your third project. |
+
+<!--
+Replace REPOSITORY-1, REPOSITORY-2 and REPOSITORY-3 with real repository names.
+You can also pin up to six repositories directly on your GitHub profile.
 -->
 
 ## 🌐 CONNECT
